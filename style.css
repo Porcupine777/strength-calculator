@@ -1,0 +1,23 @@
+body{
+font-family: Arial;
+max-width:600px;
+margin:auto;
+padding:30px;
+}
+
+input{
+padding:10px;
+margin:5px;
+}
+
+button{
+padding:10px 20px;
+ background-color:#002ead;
+      transition: 0.7s;
+}
+
+pre{
+background:#f0f0f0;
+padding:15px;
+margin-top:20px;
+}
